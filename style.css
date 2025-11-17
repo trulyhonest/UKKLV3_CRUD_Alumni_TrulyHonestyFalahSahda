@@ -1,0 +1,94 @@
+body {
+    font-family: arial;
+    margin: 20px;
+    background-color: #ffffff;
+
+    h2 {
+        text-align: center;
+        
+    }
+}
+
+.btn-tambah {
+    padding: 6px;
+    background-color: rgb(91, 91, 186);
+    border-radius: 4px;
+    color:#ffffff;
+    font-size: small;
+    
+}
+
+.container-btn {
+    text-align: right;
+    
+}
+
+table {
+    border-radius: 8px;
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 40px;
+}
+
+table, th, td {
+    border: 1px solid #dedede;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    text-align: center;
+}
+
+th {
+    background-color: rgb(118, 118, 250);
+    color: #ffffff;
+
+}
+
+td {
+    background-color: #f7f7f7;
+}
+
+
+a {
+    text-decoration: none;
+    color:blue;
+}
+
+form input, form textarea, form button {
+    display: block;
+    margin-bottom: 10px;
+    padding: 8px;
+    width: 500px;
+    justify-content: center;
+}
+
+.input {
+    
+    justify-content: center;
+    display: flex ;
+    width: 100%;
+}
+
+.edit-form {
+    display: flex;
+    justify-content: center ;
+}
+
+.cp {
+    display: flex;
+    justify-content: center ;
+}
+
+.cp2 {
+    display: flex;
+    justify-content: center ;
+}
+button {
+    background-color: rgb(118, 118, 250);
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    color:#ffffff
+}
